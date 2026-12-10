@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Anupama Kannan",
+    "section": "",
+    "text": "Download CV (PDF)\nWaco, Texas · Anupama_Kannan1@baylor.edu · ankan12.github.io · github.com/ankan12"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Anupama Kannan",
+    "section": "Education",
+    "text": "Education\nBaylor University, Waco, Texas\n\nPhD in Statistical Science, expected May 2027\nMS in Statistics, December 2023\nBS in Statistics and Biology, May 2022"
+  },
+  {
+    "objectID": "cv.html#research-and-consulting",
+    "href": "cv.html#research-and-consulting",
+    "title": "Anupama Kannan",
+    "section": "Research and consulting",
+    "text": "Research and consulting\nGraduate Research Assistant, Baylor University, September 2023 to present\nAdvisors David Kahle and Michael Gallaugher\n\nDeveloped tensortools, an R package for tensor-variate simulation and maximum likelihood estimation.\nDeveloped a model-fit diagnostic for tensor-variate data and investigated tensor decomposition methods.\n\nGraduate Student Statistical Consultant, Baylor University, June 2022 to August 2025\nSupervisor Rodney Sturdivant\n\nApplied ANOVA, generalized linear mixed models, and sample-size calculations to client research projects.\nAdministered Qualtrics surveys with more than 200 respondents."
+  },
+  {
+    "objectID": "cv.html#teaching",
+    "href": "cv.html#teaching",
+    "title": "Anupama Kannan",
+    "section": "Teaching",
+    "text": "Teaching\nTeacher of Record, Baylor University, August 2025 to present\n\nTeach Elementary Statistics and Business Statistics in sections of up to 30 students.\nDevelop slides, homework, and exams and hold weekly office hours."
+  },
+  {
+    "objectID": "cv.html#publications",
+    "href": "cv.html#publications",
+    "title": "Anupama Kannan",
+    "section": "Publications",
+    "text": "Publications\n\nPrahl, A., Fraze, K., Kannan, A., Grauzer, J., & Sturdivant, R. X. (2026). Functional reading activities to motivate and empower: Maintenance of reading outcomes for young adults with intellectual and developmental disabilities following a randomized controlled trial. American Journal of Speech-Language Pathology, 35(5), 2337–2350. DOI\nPrahl, A., Fraze, K., Kannan, A., Grauzer, J., & Sturdivant, R. X. (2025). Functional reading activities to motivate and empower for young adults with intellectual or developmental disabilities: A randomized pilot trial. American Journal of Speech-Language Pathology, 34(5), 2704–2720. DOI · 2025 Editor’s Award\nHarris, D., Sturdivant, R. X., & Kannan, A. (2024). The reality of patient bodily waste management: Nurse perceptions of current practice and staff safety. Journal of Hospital Administration, 13(2), 20–27. DOI\nWagner, N. D., Quach, E., Buscho, S., Ricciardelli, A., Kannan, A., Naung, S. W., Phillip, G., Sheppard, B., Ferguson, L., Allen, A., Sharon, C., Duke, J. R., Taylor, R. B., Austin, B. J., Stovall, J. K., Haggard, B. E., Chambliss, C. K., Brooks, B. W., & Scott, J. T. (2021). Nitrogen form, concentration, and micronutrient availability affect microcystin production in cyanobacterial blooms. Harmful Algae, 103, 102002. DOI"
+  },
+  {
+    "objectID": "cv.html#conference-presentations",
+    "href": "cv.html#conference-presentations",
+    "title": "Anupama Kannan",
+    "section": "Conference presentations",
+    "text": "Conference presentations\n\nKannan, A., Kahle, D., & Gallaugher, M. (2026, August). Tensortools: Tools for tensor-variate distributions and decompositions. Joint Statistical Meetings, Boston, Massachusetts. Abstract\nHarris, D., King, E., Huntington, J., Withey, S., Sturdivant, R., & Kannan, A. (2024, March). Resilience in learning and working environments: Examining design impact on interior design students and professionals, preliminary findings. Interior Design Educators Council Annual Conference, New York, New York."
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "Anupama Kannan",
+    "section": "Technical skills",
+    "text": "Technical skills\n\nProgramming and tools — R, Stan, Git, Quarto, LaTeX, Excel, and Qualtrics\nStatistical methods and coursework — tensor-variate modeling, Bayesian methods, survival analysis, experimental design, and advanced computational biology"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Anupama Kannan",
+    "section": "",
+    "text": "I’m a PhD student in Statistical Science at Baylor University, expecting to graduate in May 2027. I develop statistical methods and R software for data organized along multiple dimensions, and I collaborate with researchers on applied statistical questions.\n\nSeeking applied statistics, biostatistics, and statistical research roles starting summer 2027.\n\n\nView selected work Download CV (PDF) Email me"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Anupama Kannan",
+    "section": "Selected work",
+    "text": "Selected work\n\n\ntensortools\nAn R package I developed for simulating, fitting, and checking models for tensor-valued data. A worked example shows how to check a model on new simulated measurements.\n\n\nFunctional literacy pilot trial\nA randomized study I co-authored on a reading intervention for young adults with intellectual or developmental disabilities. The paper received the journal’s 2025 Editor’s Award."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Selected Work",
+    "section": "",
+    "text": "I develop tensortools, an R package for simulating tensor-valued data, estimating model parameters, and assessing model fit. I developed a model-fit diagnostic as part of my dissertation research. I presented the package at the 2026 Joint Statistical Meetings in work co-authored with David Kahle and Michael Gallaugher.\nImagine that each participant in a study has readings from several sensors at several times under two conditions. Each participant’s readings form a three-dimensional array. A tensor model can estimate a covariance matrix for each dimension, so relationships among sensors, times, and conditions can each be described separately.\n\n\nIn this example, I simulate measurements for 240 participants and fit a tensor-normal model. I then use the fitted model to compute squared Mahalanobis distances for a separate set of 100 simulated participants. Each distance measures how far a participant’s readings are from the estimated mean after accounting for the fitted covariance.\n\n\nShow reproducible R code\nlibrary(tensortools)\nlibrary(ggplot2)\n\nset.seed(2027)\nshape &lt;- c(sensor = 3, time = 4, condition = 2)\ncovariances &lt;- Map(\n  function(size, rho) toeplitz(rho ^ seq.int(0, size - 1)),\n  shape, c(0.45, 0.65, 0.35)\n)\n\nsimulate &lt;- function(n) {\n  rtnorm(n, mu = array(0, shape), sigmas = covariances)\n}\ntraining &lt;- simulate(240)\nheld_out &lt;- simulate(100)\nfit &lt;- tensor_mle_normal(training)\n\n# Apply the inverse covariance along each dimension of every held-out draw.\nprecisions &lt;- lapply(fit$sigmas, solve)\ndistances &lt;- vapply(seq_len(n_draws(held_out)), function(i) {\n  centered &lt;- pull_draw(held_out, i) - fit$mu\n  weighted &lt;- Reduce(\n    function(x, mode) n_prod(x, mode, precisions[[mode]]),\n    seq_along(shape), init = centered\n  )\n  sum(centered * weighted)\n}, numeric(1))\n\nquantiles &lt;- data.frame(\n  reference = qchisq(ppoints(length(distances)), df = prod(shape)),\n  observed = sort(distances)\n)\n\nggplot(quantiles, aes(reference, observed)) +\n  geom_abline(slope = 1, intercept = 0, colour = \"#64756d\", linetype = 2) +\n  geom_point(colour = \"#14614e\", alpha = 0.78, size = 2) +\n  coord_equal(xlim = c(8, 52), ylim = c(8, 52)) +\n  labs(\n    x = \"Reference chi-square quantiles\",\n    y = \"Held-out squared distances\"\n  ) +\n  theme_minimal(base_size = 12) +\n  theme(panel.grid.minor = element_blank())\n\n\n\n\n\n\n\n\nFigure 1: Distances for 100 simulated participants compared with a chi-square reference with 24 degrees of freedom.\n\n\n\n\n\nThe points broadly follow the diagonal, as expected for data simulated from the model family. The chi-square curve is a reference because the mean and covariance are estimated. On real data, systematic departures would give me a reason to investigate where the model fits poorly.\nR package source · Joint Statistical Meetings abstract"
+  },
+  {
+    "objectID": "projects.html#tensortools",
+    "href": "projects.html#tensortools",
+    "title": "Selected Work",
+    "section": "",
+    "text": "I develop tensortools, an R package for simulating tensor-valued data, estimating model parameters, and assessing model fit. I developed a model-fit diagnostic as part of my dissertation research. I presented the package at the 2026 Joint Statistical Meetings in work co-authored with David Kahle and Michael Gallaugher.\nImagine that each participant in a study has readings from several sensors at several times under two conditions. Each participant’s readings form a three-dimensional array. A tensor model can estimate a covariance matrix for each dimension, so relationships among sensors, times, and conditions can each be described separately.\n\n\nIn this example, I simulate measurements for 240 participants and fit a tensor-normal model. I then use the fitted model to compute squared Mahalanobis distances for a separate set of 100 simulated participants. Each distance measures how far a participant’s readings are from the estimated mean after accounting for the fitted covariance.\n\n\nShow reproducible R code\nlibrary(tensortools)\nlibrary(ggplot2)\n\nset.seed(2027)\nshape &lt;- c(sensor = 3, time = 4, condition = 2)\ncovariances &lt;- Map(\n  function(size, rho) toeplitz(rho ^ seq.int(0, size - 1)),\n  shape, c(0.45, 0.65, 0.35)\n)\n\nsimulate &lt;- function(n) {\n  rtnorm(n, mu = array(0, shape), sigmas = covariances)\n}\ntraining &lt;- simulate(240)\nheld_out &lt;- simulate(100)\nfit &lt;- tensor_mle_normal(training)\n\n# Apply the inverse covariance along each dimension of every held-out draw.\nprecisions &lt;- lapply(fit$sigmas, solve)\ndistances &lt;- vapply(seq_len(n_draws(held_out)), function(i) {\n  centered &lt;- pull_draw(held_out, i) - fit$mu\n  weighted &lt;- Reduce(\n    function(x, mode) n_prod(x, mode, precisions[[mode]]),\n    seq_along(shape), init = centered\n  )\n  sum(centered * weighted)\n}, numeric(1))\n\nquantiles &lt;- data.frame(\n  reference = qchisq(ppoints(length(distances)), df = prod(shape)),\n  observed = sort(distances)\n)\n\nggplot(quantiles, aes(reference, observed)) +\n  geom_abline(slope = 1, intercept = 0, colour = \"#64756d\", linetype = 2) +\n  geom_point(colour = \"#14614e\", alpha = 0.78, size = 2) +\n  coord_equal(xlim = c(8, 52), ylim = c(8, 52)) +\n  labs(\n    x = \"Reference chi-square quantiles\",\n    y = \"Held-out squared distances\"\n  ) +\n  theme_minimal(base_size = 12) +\n  theme(panel.grid.minor = element_blank())\n\n\n\n\n\n\n\n\nFigure 1: Distances for 100 simulated participants compared with a chi-square reference with 24 degrees of freedom.\n\n\n\n\n\nThe points broadly follow the diagonal, as expected for data simulated from the model family. The chi-square curve is a reference because the mean and covariance are estimated. On real data, systematic departures would give me a reason to investigate where the model fits poorly.\nR package source · Joint Statistical Meetings abstract"
+  },
+  {
+    "objectID": "projects.html#literacy-study",
+    "href": "projects.html#literacy-study",
+    "title": "Selected Work",
+    "section": "Functional literacy pilot trial",
+    "text": "Functional literacy pilot trial\nI co-authored a randomized pilot trial of Functional Reading Activities to Motivate and Empower (FRAME), an intervention for young adults with intellectual or developmental disabilities. The intervention taught reading strategies using everyday materials such as text messages and emails.\nThe pilot included 44 young adults. Immediately after the intervention, participants in the FRAME group improved more than those in the control group on the primary outcome, use of reading comprehension strategies. A six-month follow-up found that some of the initial gains in strategy use persisted. The pilot paper received the American Journal of Speech-Language Pathology’s 2025 Editor’s Award.\nPilot trial · Six-month follow-up · Baylor award announcement"
+  }
+]
