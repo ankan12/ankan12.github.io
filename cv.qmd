@@ -1,0 +1,69 @@
+---
+title: "Anupama Kannan"
+subtitle: "Curriculum vitae"
+description-meta: "Education, research, consulting, teaching, publications, and presentations."
+format:
+  html:
+    format-links: false
+  typst:
+    papersize: us-letter
+    margin:
+      x: 0.65in
+      y: 0.55in
+    fontsize: 10pt
+    linestretch: 0.65
+    page-numbering: false
+    linkcolor: "#16604d"
+---
+
+::: {.content-visible when-format="html"}
+[Download CV (PDF)](cv.pdf){.btn .btn-primary}
+:::
+
+Waco, Texas · [Anupama_Kannan1@baylor.edu](mailto:Anupama_Kannan1@baylor.edu) · [ankan12.github.io](https://ankan12.github.io/) · [github.com/ankan12](https://github.com/ankan12)
+
+## Education
+
+**Baylor University**, Waco, Texas
+
+- PhD in Statistical Science, expected May 2027
+- MS in Statistics, December 2023
+- BS in Statistics and Biology, May 2022
+
+## Research and consulting
+
+**Graduate Research Assistant**, Baylor University, September 2023 to present\
+Advisors David Kahle and Michael Gallaugher
+
+- Developed [`tensortools`](https://github.com/ankan12/tensortools), an R package for tensor-variate simulation and maximum likelihood estimation.
+- Developed a model-fit diagnostic for tensor-variate data and investigated tensor decomposition methods.
+
+**Graduate Student Statistical Consultant**, Baylor University, June 2022 to August 2025\
+Supervisor Rodney Sturdivant
+
+- Applied ANOVA, generalized linear mixed models, and sample-size calculations to client research projects.
+- Administered Qualtrics surveys with more than 200 respondents.
+
+## Teaching
+
+**Teacher of Record**, Baylor University, August 2025 to present
+
+- Teach Elementary Statistics and Business Statistics in sections of up to 30 students.
+- Develop slides, homework, and exams and hold weekly office hours.
+
+## Publications
+
+1. Prahl, A., Fraze, K., **Kannan, A.**, Grauzer, J., & Sturdivant, R. X. (2026). Functional reading activities to motivate and empower: Maintenance of reading outcomes for young adults with intellectual and developmental disabilities following a randomized controlled trial. *American Journal of Speech-Language Pathology*, 35(5), 2337–2350. [DOI](https://doi.org/10.1044/2026_AJSLP-26-00004)
+2. Prahl, A., Fraze, K., **Kannan, A.**, Grauzer, J., & Sturdivant, R. X. (2025). Functional reading activities to motivate and empower for young adults with intellectual or developmental disabilities: A randomized pilot trial. *American Journal of Speech-Language Pathology*, 34(5), 2704–2720. [DOI](https://doi.org/10.1044/2025_AJSLP-25-00029) · [2025 Editor’s Award](https://statistics.artsandsciences.baylor.edu/news/story/2026/faculty-and-graduate-student-research-team-receives-prestigious-2025-editors-award)
+3. Harris, D., Sturdivant, R. X., & **Kannan, A.** (2024). The reality of patient bodily waste management: Nurse perceptions of current practice and staff safety. *Journal of Hospital Administration*, 13(2), 20–27. [DOI](https://doi.org/10.5430/jha.v13n2p20)
+4. Wagner, N. D., Quach, E., Buscho, S., Ricciardelli, A., **Kannan, A.**, Naung, S. W., Phillip, G., Sheppard, B., Ferguson, L., Allen, A., Sharon, C., Duke, J. R., Taylor, R. B., Austin, B. J., Stovall, J. K., Haggard, B. E., Chambliss, C. K., Brooks, B. W., & Scott, J. T. (2021). Nitrogen form, concentration, and micronutrient availability affect microcystin production in cyanobacterial blooms. *Harmful Algae*, 103, 102002. [DOI](https://doi.org/10.1016/j.hal.2021.102002)
+
+## Conference presentations
+
+- **Kannan, A.**, Kahle, D., & Gallaugher, M. (2026, August). Tensortools: Tools for tensor-variate distributions and decompositions. Joint Statistical Meetings, Boston, Massachusetts. [Abstract](https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/abstract.cfm?sid=7101&tid=7265)
+- Harris, D., King, E., Huntington, J., Withey, S., Sturdivant, R., & **Kannan, A.** (2024, March). Resilience in learning and working environments: Examining design impact on interior design students and professionals, preliminary findings. Interior Design Educators Council Annual Conference, New York, New York.
+
+## Technical skills
+
+- **Programming and tools** — R, Stan, Git, Quarto, LaTeX, Excel, and Qualtrics
+- **Statistical methods and coursework** — tensor-variate modeling, Bayesian methods, survival analysis, experimental design, and advanced computational biology

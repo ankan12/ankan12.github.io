@@ -1,0 +1,34 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - projects.qmd
+    - cv.qmd
+
+website:
+  title: "Anupama Kannan"
+  description: "Statistical Science PhD student at Baylor University working on statistical computing in R, tensor-valued data, and applied research."
+  site-url: https://ankan12.github.io/
+  navbar:
+    background: "#16342e"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Selected Work
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/ankan12
+        text: GitHub
+      - icon: envelope
+        href: mailto:Anupama_Kannan1@baylor.edu
+        text: Email
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

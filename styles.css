@@ -1,0 +1,118 @@
+:root {
+  --site-ink: #192f29;
+  --site-muted: #4d655c;
+  --site-accent: #16604d;
+  --site-rule: #cbdad3;
+  --site-paper: #fafaf5;
+}
+
+body {
+  background: var(--site-paper);
+  color: var(--site-ink);
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--site-accent);
+  text-underline-offset: 0.18em;
+}
+
+#quarto-content main {
+  padding-bottom: 3rem;
+}
+
+main h1, main h2, main h3 {
+  color: var(--site-ink);
+  font-family: Georgia, serif;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+#title-block-header .title {
+  font-size: clamp(2.6rem, 7vw, 4.6rem);
+  letter-spacing: -0.04em;
+}
+
+#title-block-header .subtitle {
+  color: var(--site-muted);
+  font-size: 1.25rem;
+}
+
+.navbar-title {
+  font-family: Georgia, serif;
+}
+
+.home-page #title-block-header {
+  margin-top: clamp(1.8rem, 6vw, 4rem);
+}
+
+.home-intro {
+  margin-bottom: 2.7rem;
+  max-width: 41rem;
+}
+
+.home-intro > p {
+  font-size: clamp(1.08rem, 2.4vw, 1.34rem);
+}
+
+.availability {
+  border-left: 3px solid var(--site-accent);
+  color: var(--site-muted);
+  padding-left: 0.9rem;
+}
+
+.home-actions > p {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 0.85rem;
+  margin-top: 1.4rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: #16604d;
+  --bs-btn-border-color: #16604d;
+  --bs-btn-hover-bg: #104838;
+  --bs-btn-hover-border-color: #104838;
+  --bs-btn-active-bg: #104838;
+  --bs-btn-active-border-color: #104838;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #16604d;
+  --bs-btn-border-color: #16604d;
+  --bs-btn-hover-bg: #16604d;
+  --bs-btn-hover-border-color: #16604d;
+  --bs-btn-active-bg: #16604d;
+  --bs-btn-active-border-color: #16604d;
+}
+
+.work-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+}
+
+.work-card {
+  background: #f0f4ee;
+  border-top: 2px solid var(--site-rule);
+  padding: 1.25rem;
+}
+
+.work-card h3 {
+  font-size: 1.45rem;
+  margin: 0 0 0.65rem;
+}
+
+.work-card p {
+  margin: 0;
+}
+
+.quarto-figure figcaption {
+  color: var(--site-muted);
+}
+
+main :where(p, li) {
+  overflow-wrap: break-word;
+}

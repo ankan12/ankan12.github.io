@@ -1,0 +1,81 @@
+---
+title: "Selected Work"
+description-meta: "A worked tensortools example in R and a randomized pilot trial of a functional literacy intervention."
+code-fold: true
+code-summary: "Show reproducible R code"
+code-copy: true
+---
+
+## tensortools {#tensortools}
+
+I develop `tensortools`, an R package for simulating tensor-valued data, estimating model parameters, and assessing model fit. I developed a model-fit diagnostic as part of my dissertation research. I presented the package at the 2026 Joint Statistical Meetings in work co-authored with David Kahle and Michael Gallaugher.
+
+Imagine that each participant in a study has readings from several sensors at several times under two conditions. Each participant’s readings form a three-dimensional array. A tensor model can estimate a covariance matrix for each dimension, so relationships among sensors, times, and conditions can each be described separately.
+
+### Checking a model on new data
+
+In this example, I simulate measurements for 240 participants and fit a tensor-normal model. I then use the fitted model to compute squared Mahalanobis distances for a separate set of 100 simulated participants. Each distance measures how far a participant’s readings are from the estimated mean after accounting for the fitted covariance.
+
+```{r}
+#| label: fig-tensor-check
+#| fig-cap: "Distances for 100 simulated participants compared with a chi-square reference with 24 degrees of freedom."
+#| fig-alt: "Q-Q plot of held-out squared Mahalanobis distances. Points broadly follow the diagonal, with modest deviations at the highest quantiles."
+#| fig-width: 5.5
+#| fig-height: 4.3
+
+library(tensortools)
+library(ggplot2)
+
+set.seed(2027)
+shape <- c(sensor = 3, time = 4, condition = 2)
+covariances <- Map(
+  function(size, rho) toeplitz(rho ^ seq.int(0, size - 1)),
+  shape, c(0.45, 0.65, 0.35)
+)
+
+simulate <- function(n) {
+  rtnorm(n, mu = array(0, shape), sigmas = covariances)
+}
+training <- simulate(240)
+held_out <- simulate(100)
+fit <- tensor_mle_normal(training)
+
+# Apply the inverse covariance along each dimension of every held-out draw.
+precisions <- lapply(fit$sigmas, solve)
+distances <- vapply(seq_len(n_draws(held_out)), function(i) {
+  centered <- pull_draw(held_out, i) - fit$mu
+  weighted <- Reduce(
+    function(x, mode) n_prod(x, mode, precisions[[mode]]),
+    seq_along(shape), init = centered
+  )
+  sum(centered * weighted)
+}, numeric(1))
+
+quantiles <- data.frame(
+  reference = qchisq(ppoints(length(distances)), df = prod(shape)),
+  observed = sort(distances)
+)
+
+ggplot(quantiles, aes(reference, observed)) +
+  geom_abline(slope = 1, intercept = 0, colour = "#64756d", linetype = 2) +
+  geom_point(colour = "#14614e", alpha = 0.78, size = 2) +
+  coord_equal(xlim = c(8, 52), ylim = c(8, 52)) +
+  labs(
+    x = "Reference chi-square quantiles",
+    y = "Held-out squared distances"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(panel.grid.minor = element_blank())
+```
+
+The points broadly follow the diagonal, as expected for data simulated from the model family. The chi-square curve is a reference because the mean and covariance are estimated. On real data, systematic departures would give me a reason to investigate where the model fits poorly.
+
+[R package source](https://github.com/ankan12/tensortools) · [Joint Statistical Meetings abstract](https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/abstract.cfm?sid=7101&tid=7265)
+
+## Functional literacy pilot trial {#literacy-study}
+
+I co-authored a randomized pilot trial of Functional Reading Activities to Motivate and Empower (FRAME), an intervention for young adults with intellectual or developmental disabilities. The intervention taught reading strategies using everyday materials such as text messages and emails.
+
+The pilot included 44 young adults. Immediately after the intervention, participants in the FRAME group improved more than those in the control group on the primary outcome, use of reading comprehension strategies. A six-month follow-up found that some of the initial gains in strategy use persisted. The pilot paper received the *American Journal of Speech-Language Pathology*’s 2025 Editor’s Award.
+
+[Pilot trial](https://doi.org/10.1044/2025_AJSLP-25-00029) · [Six-month follow-up](https://doi.org/10.1044/2026_AJSLP-26-00004) · [Baylor award announcement](https://statistics.artsandsciences.baylor.edu/news/story/2026/faculty-and-graduate-student-research-team-receives-prestigious-2025-editors-award)

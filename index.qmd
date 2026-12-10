@@ -1,0 +1,33 @@
+---
+title: "Anupama Kannan"
+description-meta: "Statistical Science PhD student at Baylor University. Statistical computing in R, tensor-valued data, and applied research. Available summer 2027."
+body-classes: home-page
+---
+
+::: {.home-intro}
+I’m a PhD student in Statistical Science at Baylor University, expecting to graduate in **May 2027**. I develop statistical methods and R software for data organized along multiple dimensions, and I collaborate with researchers on applied statistical questions.
+
+::: {.availability}
+Seeking applied statistics, biostatistics, and statistical research roles starting **summer 2027**.
+:::
+
+::: {.home-actions}
+[View selected work](projects.qmd){.btn .btn-primary} [Download CV (PDF)](cv.pdf){.btn .btn-outline-primary} [Email me](mailto:Anupama_Kannan1@baylor.edu)
+:::
+:::
+
+## Selected work
+
+::: {.work-grid}
+::: {.work-card}
+### [tensortools](projects.qmd#tensortools)
+
+An R package I developed for simulating, fitting, and checking models for tensor-valued data. A worked example shows how to check a model on new simulated measurements.
+:::
+
+::: {.work-card}
+### [Functional literacy pilot trial](projects.qmd#literacy-study)
+
+A randomized study I co-authored on a reading intervention for young adults with intellectual or developmental disabilities. The paper received the journal’s 2025 Editor’s Award.
+:::
+:::
